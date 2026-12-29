@@ -14,6 +14,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v3.1.0 | [`v3.1.0`](https://github.com/chainguard-actions/peter-evans-create-or-update-comment/tree/v3.1.0) | [`23ff157`](https://github.com/peter-evans/create-or-update-comment/commit/23ff15729ef2fc348714a3bb66d2f655ca9066f2) | [`HARDENING.md`](https://github.com/chainguard-actions/peter-evans-create-or-update-comment/blob/v3.1.0/HARDENING.md) |
 | v4 | [`v4`](https://github.com/chainguard-actions/peter-evans-create-or-update-comment/tree/v4) | [`71345be`](https://github.com/peter-evans/create-or-update-comment/commit/71345be0265236311c031f5c7866368bd1eff043) | [`HARDENING.md`](https://github.com/chainguard-actions/peter-evans-create-or-update-comment/blob/v4/HARDENING.md) |
 | v5.0.0 | [`v5.0.0`](https://github.com/chainguard-actions/peter-evans-create-or-update-comment/tree/v5.0.0) | [`e8674b0`](https://github.com/peter-evans/create-or-update-comment/commit/e8674b075228eee787fea43ef493e45ece1004c9) | [`HARDENING.md`](https://github.com/chainguard-actions/peter-evans-create-or-update-comment/blob/v5.0.0/HARDENING.md) |
+| v5.0.1 | [`v5.0.1`](https://github.com/chainguard-actions/peter-evans-create-or-update-comment/tree/v5.0.1) | [`ee1792e`](https://github.com/peter-evans/create-or-update-comment/commit/ee1792e7f5fa94c6de14b15cce9615664734c35d) | [`HARDENING.md`](https://github.com/chainguard-actions/peter-evans-create-or-update-comment/blob/v5.0.1/HARDENING.md) |
 
 ## Privacy
 
